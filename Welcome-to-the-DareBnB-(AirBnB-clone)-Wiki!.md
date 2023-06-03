@@ -1,3 +1,7 @@
+## API Documentation
+
+## Database Schema
+
 ## Redux Store Shape:
 
 ```js
